@@ -1,0 +1,68 @@
+POST http://localhost:8000/create-account
+Content-Type: application/json
+
+{
+    "fullName":"Kesava",
+    "email":"kd4@gmail.com",
+    "password":"Test@123"
+
+}
+
+###
+
+POST http://localhost:8000/login
+Content-Type: application/json
+
+{
+    "email":"kdk7@gmail.com",
+    "password":"Test@123"
+
+}
+
+###
+
+POST http://localhost:8000/add-note
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY4OGQyYTA3MzM2MGZkNjUzYjRmMzc4ZSIsImlhdCI6MTc1NDMzMzY2MSwiZXhwIjoxNzU0NTQ5NjYxfQ.eq1MJoZWrqijtQ8RSHXOUTX2MIrSP0spKBLTW1rIjr4
+
+{
+  "title": "My First Note",
+  "content": "This is the content.",
+  "tags": ["first", "note"]
+}
+
+###
+
+PUT  http://localhost:8000/edit-note/688e35c6204822c0e98cbceb
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY4OGQyYTA3MzM2MGZkNjUzYjRmMzc4ZSIsImlhdCI6MTc1NDE0OTg1NiwiZXhwIjoxNzU0MzY1ODU2fQ.8_F2FF7bJ4pP0ktoToTJSBg5q9ctz6H8ki3ovk88ex4
+
+{
+  "title": "My seconde Note",
+  "content": "This is the content.",
+  "tags": ["first", "note"]
+}
+
+###
+
+GET  http://localhost:8000/get-all-notes
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY4OGQyYTA3MzM2MGZkNjUzYjRmMzc4ZSIsImlhdCI6MTc1NDI4MjYxNCwiZXhwIjoxNzU0NDk4NjE0fQ.YzpKY6E8y4M0gXhkOf6KGVL9MfNw9PGbegHNJRMSMQc
+
+###
+DELETE   http://localhost:8000/delete-notes/68908c3d86291d0769452889
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY4OGQyYTA3MzM2MGZkNjUzYjRmMzc4ZSIsImlhdCI6MTc1NDE1MDU2OSwiZXhwIjoxNzU0MzY2NTY5fQ.-x1glCoe6FeZC5d8zgJmH0VvZly9kOMfLzB8ERDMBBM
+
+###
+
+PUT  http://localhost:8000/edit-pin/68910a0d179e69d5fddb24c4
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY4OGQyYTA3MzM2MGZkNjUzYjRmMzc4ZSIsImlhdCI6MTc1NDE0OTg1NiwiZXhwIjoxNzU0MzY1ODU2fQ.8_F2FF7bJ4pP0ktoToTJSBg5q9ctz6H8ki3ovk88ex4
+
+{
+  "isPinned": true
+}
+
+###
+
+GET  http://localhost:8000/get-user
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY4OGU1NzliMzdlY2FmY2I4MDZmNDQ4YyIsImlhdCI6MTc1NDE1OTAwMywiZXhwIjoxNzU0Mzc1MDAzfQ.uyPODj70Oe0fcqBJ1uJxnbTpLUaB1xpx6NCSeUrURCU
