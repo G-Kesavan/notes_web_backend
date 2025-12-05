@@ -25,8 +25,8 @@ const noteSchema = new Schema({
     },
     createdOn:{
         type: Date,
-        default: new Date().getTime()
+        default: Date.now
     }
 })
 
-export default mongoose.model("note", noteSchema);
+export default mongoose.models.Note || mongoose.model("Note", noteSchema);
